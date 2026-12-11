@@ -1,0 +1,3 @@
+Um brinquedo foi cadastrado!
+O brinquedo rr foi cadastrado.
+[11/12/2026 11:42:48] O brinquedo ps5 foi cadastrado.
